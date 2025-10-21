@@ -1,0 +1,10 @@
+node_modules
+.output
+dist
+build
+coverage
+.vercel
+.tanstack
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
